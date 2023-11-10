@@ -15,9 +15,9 @@ Volviendo al Pathfinding desarrollado para este proyecto, lo primero que se hace
 
 En el juego se consideran 4 fantasmas, cada uno se mueve por el mapa de una manera ligeramente distinta, pero todos utilizan el algoritmo de Pathfinding de algún modo para lograrlo. El fantasma azul, persigue al jugador en todo momento por lo que el punto final que se le pasa al Pathfinding es la localización del jugador. El fantasma café se mueve aleatoriamente por el mapa de modo que se escoge un nodo final aleatorio cada 3 segundos para lograr ese efecto. El fantasma rojo también se mueve aleatoriamente, pero si se encuentra a menos de tres bloques del jugador, empezará a seguirlo hasta que el jugador salga del rango. Finalmente el fantasma rosado se mueve de manera aleatoria pero en momentos aleatorios empezará a seguir al jugador por unos segundos.
 
-![inicioRedimensionadoSinFondo](https://github.com/issolis/PacCEMan/assets/50973343/2692b7aa-fbd7-4aec-8fbe-b24ce320b05c)
-
 ## Algoritmo para manejo de señales del control
 El control creado para el juego tiene un algoritmo específico mediante el cual las señales se transmiten desde cada uno de los botones del control hasta el cliente. 
 
 Se crea una clase llamada _ArduinoSignalReader_; dicha clase hereda a su vez de la clase _Thread_ de java, para poder generara un hilo que se mantenga activo y escuchar cualquier señal que pueda recibir desde el control. Si una señal es captada por dicho hilo, este guardará la señal en una lista compartida de tipo **BlockingQueue** de manera tal que el cliente pueda estar consultando esa lista periodicamente e ir extrayendo las diferentes señales provenientes del control que hayan sido recopiladas en esa cola compartida.
+
+![inicioRedimensionadoSinFondo](https://github.com/issolis/PacCEMan/assets/50973343/2692b7aa-fbd7-4aec-8fbe-b24ce320b05c)
