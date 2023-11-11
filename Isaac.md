@@ -1,0 +1,8 @@
+|   Actividad   |  Descripción  | Tiempo Estimado <br> (Días) | Responsable a cargo | Fecha de entrega |
+| ------------- | ------------- | --------------- | ------------------- | ---------------- | 
+| Matriz como pantalla de juego | Crear una estructura de datos <br> que sea la base del movimiento y pathfinding. | 7 | Isaac Solís | 26/10 |
+| Algoritmo de Pathfinding | Creación del algoritmo que servirá <br> para el movimiento de los fantasmas. | 4 | Isaac Solís | 30/10 |
+| Pastillas | Se generan pastillas por el mapa. Al "comer" una se dan 2mil puntos y los fantasmas son vulnerables.  | 1 | Isaac Solís  | 01/11   |
+| Fantasmas | Se generan al inicio y se mueven de forma específica por el mapa usando el pathfinding.  | 4 |  Isaac Solís |  05/11 |
+| Manejo de vidas | Debe crearse un contador con 3 vidas, las cuales se reducen si se colisiona con un fantasma.  |2| Isaac Solís |  07/11  |
+
